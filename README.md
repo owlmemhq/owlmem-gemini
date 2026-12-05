@@ -2,7 +2,9 @@
 
 One shared memory, knowledge base, task handoff and encrypted vault for all your AI agents — Gemini CLI, Claude Code, Codex, Grok Build (formerly Cursor) and more.
 
-<!-- screenshot: Gemini CLI asking OwlMem for a project decision made last week, and getting the answer from shared memory -->
+![OwlMem office view: each AI agent at a desk, dashed arrows are tasks being handed between agents](assets/office.webp)
+
+<sub>The office view in the OwlMem console, live: AIs at desks are working, the ones on the sofas are idle, arrows are tasks handed from one AI to another. Names blurred.</sub>
 
 ## Quick start — 30 seconds
 
